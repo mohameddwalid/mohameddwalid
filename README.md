@@ -1,37 +1,64 @@
-Hi, I'm Mohamed Walid 👋
+<h1 align="center">Hi 👋, I'm Mohamed Walid</h1>
+<h3 align="center">Backend & AI Engineer · Backend-focused Full-Stack · I build backend systems and AI agents that real businesses use</h3>
 
-Backend & AI Engineer based in Cairo, Egypt. I build backend systems and AI agents that real businesses use every day.
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Backend+%7C+AI+%7C+Full-Stack;Django+%7C+FastAPI+%7C+Spring+Boot;React+%7C+Next.js+%7C+Node.js;AI+agents+%2B+RAG+%2B+MCP+servers;Open+to+Backend%2C+AI+%26+Full-Stack+roles" alt="Typing SVG" />
+  </a>
+</p>
 
-🎓 B.Sc. Computer Science and Engineering, German University in Cairo (2026). Bachelor thesis on worst-case optimal join algorithms (grade: Excellent)
-💼 Spent 1.5 years as a Backend & AI Engineer at a UAE-based company, building a multi-tenant SaaS CRM for healthcare clinics from the ground up
-🤖 I work daily with Claude Code and Codex: I give them context, compare approaches, decide, and review every change
-📫 LinkedIn · mohamedmonier2003@gmail.com
-🛠️ Tech I work with
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohamed-walid-016270272"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:mohamedmonier2003@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=mohameddwalid&label=Profile%20views&color=0e75b6&style=for-the-badge" />
+</p>
 
-Languages: Python · Java · JavaScript · SQL · C#
+---
 
-Backend: Django REST Framework · FastAPI · Spring Boot · Node.js / Express · Socket.IO · gRPC · Celery
+### 🙋‍♂️ About me
 
-AI: LangChain agents & tool calling · RAG (pgvector, FAISS, hybrid search) · MCP servers · OpenAI / Anthropic / Gemini APIs · n8n · scikit-learn · PyTorch
+- 💼 **1.5 years as a Backend & AI Engineer** at a UAE-based company, building a multi-tenant SaaS CRM for healthcare clinics from the ground up
+- 🤖 Built WhatsApp booking agents with multi-LLM failover, hybrid RAG search and an MCP server, all in production
+- 🎓 **B.Sc. Computer Science & Engineering**, German University in Cairo (2026). Thesis on worst-case optimal join algorithms, graded *Excellent*
+- 🎯 **Open to:** Backend, AI Engineering and backend-focused Full-Stack roles
+- 📍 Cairo, Egypt · open to Egypt, the UAE, Saudi Arabia and Europe
 
-Data: PostgreSQL · Redis · MongoDB · Neo4j · Cassandra · Elasticsearch · RabbitMQ
+---
 
-Frontend: React · Next.js
+### 🧰 Tech stack
 
-DevOps & Cloud: Docker · Kubernetes · AWS (EC2, S3) · Prometheus / Grafana · Git
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,java,js,cs,django,fastapi,spring,nodejs,express,react,nextjs&perline=11" /><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,rabbitmq,elasticsearch,cassandra,docker,kubernetes,aws,prometheus,grafana&perline=11" /><br/>
+  <img src="https://skillicons.dev/icons?i=pytorch,sklearn,tensorflow,dotnet,flutter,git,github,postman&perline=8" />
+</p>
 
-💼 Professional work (private, under NDA)
+<p align="center">
+  <b>AI:</b> LangChain agents & tool calling · RAG (pgvector, FAISS, hybrid search) · MCP · OpenAI / Anthropic / Gemini APIs · n8n · Neo4j knowledge graphs
+</p>
 
-Multi-tenant SaaS CRM for healthcare clinics Unified WhatsApp / Messenger / Instagram inbox through the Meta APIs, appointments, campaigns, invoicing and role-based access, with each clinic's data kept separate. AI layer: a WhatsApp booking agent with multi-LLM failover, a LangChain tool-calling agent (co-developed) that acts inside the CRM, hybrid RAG over each clinic's knowledge base, an MCP server, and a playground for testing agents. Django REST FastAPI Node.js PostgreSQL pgvector Redis Celery Docker AWS
+---
 
-Esports platform Django REST backend, real-time chat scaled with Redis, payments and social login, plus a fine-tuned DistilBERT model for chat moderation. Django REST Socket.IO Redis PyTorch Transformers
+### 💼 Professional work *(private · under NDA)*
 
-🚀 Featured projects
+**🏥 Multi-tenant SaaS CRM for healthcare clinics**
+One inbox for WhatsApp, Messenger and Instagram through the Meta APIs, plus appointments, campaigns, invoicing and role-based access, with each clinic's data kept separate.
+AI layer: a WhatsApp booking agent with multi-LLM failover, a LangChain tool-calling agent (co-developed), hybrid RAG over each clinic's knowledge base, an MCP server, and a Next.js/Tauri playground for testing agents.
 
-Event Ticketing Platform · Scrum Master of a 12-person team Spring Boot microservices with an API gateway, a database per service, a RabbitMQ saga with dead-letter queues, Redis caching, and Prometheus / Grafana / Loki monitoring on Kubernetes. Java Spring Boot PostgreSQL MongoDB Neo4j RabbitMQ Kubernetes
+**🎮 Esports platform**
+Django REST backend, real-time chat scaled with Redis, payments and social login, plus a fine-tuned DistilBERT model for chat moderation.
 
-Hotel Analytics & Graph-RAG Travel Assistant · team of 4 An ML pipeline on 50K hotel records where we caught data leakage and explained models with SHAP and LIME, plus a travel assistant answering hotel questions from a Neo4j knowledge graph and semantic search over reviews. Python scikit-learn Neo4j FAISS Hugging Face Streamlit
+---
 
-ExploreInEase · team of 5 A MERN travel platform with bookings, Stripe payments, the Amadeus API and six user roles. React Node.js Express MongoDB
+### 🚀 Featured projects
 
-⭐ Open to backend and AI engineering roles in Egypt, the UAE, Saudi Arabia or Europe.
+| Project | What it is | Stack |
+|---|---|---|
+| [**Event Ticketing Platform**](https://github.com/mohameddwalid/Event-Ticketing-Platform) | Spring Boot microservices, RabbitMQ saga with dead-letter queues, database per service, monitored on Kubernetes. I was Scrum Master of a 12-person team | Java · Spring Boot · PostgreSQL · Neo4j · Cassandra · Elasticsearch · K8s |
+| [**Hotel Analytics & Graph-RAG**](https://github.com/mohameddwalid/International-Hotel-Booking-Analytics-RAG) | ML on 50K bookings (caught data leakage, SHAP/LIME) plus a travel assistant over a Neo4j knowledge graph and semantic review search | Python · scikit-learn · Neo4j · FAISS · Hugging Face |
+| [**ExploreInEase**](https://github.com/mohameddwalid/ExploreInEase) | MERN travel platform with bookings, Stripe payments, the Amadeus API and six user roles | React · Node.js · Express · MongoDB |
+| [**Tomasulo Simulator**](https://github.com/mohameddwalid/tomasulo-algorithm-with-React.js) | Visual simulator of the Tomasulo out-of-order execution algorithm | React · JavaScript |
+
+---
+
+<p align="center"><i>💡 Ask me about backend architecture, AI agents, RAG, or turning a business idea into a working system.</i></p>
