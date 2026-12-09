@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Mohamed Walid</h1>
-<h3 align="center">Backend & AI Engineer · Backend-focused Full-Stack · I build backend systems and AI agents that real businesses use</h3>
+<h3 align="center">Backend & AI Engineer · Full-Stack (React, Node.js) · I build backend systems and AI agents that real businesses use</h3>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
@@ -20,7 +20,7 @@
 - 💼 **1.5 years as a Backend & AI Engineer** at a UAE-based company, building a multi-tenant SaaS CRM for healthcare clinics from the ground up
 - 🤖 Built WhatsApp booking agents with multi-LLM failover, hybrid RAG search and an MCP server, all in production
 - 🎓 **B.Sc. Computer Science & Engineering**, German University in Cairo (2026). Thesis on worst-case optimal join algorithms, graded *Excellent*
-- 🎯 **Open to:** Backend, AI Engineering and backend-focused Full-Stack roles
+- 🎯 **Open to:** Backend, AI Engineering and Full-Stack roles
 - 📍 Cairo, Egypt · open to Egypt, the UAE, Saudi Arabia and Europe
 
 ---
@@ -57,6 +57,7 @@ Django REST backend, real-time chat scaled with Redis, payments and social login
 | [**Event Ticketing Platform**](https://github.com/mohameddwalid/Event-Ticketing-Platform) | Spring Boot microservices, RabbitMQ saga with dead-letter queues, database per service, monitored on Kubernetes. I was Scrum Master of a 12-person team | Java · Spring Boot · PostgreSQL · Neo4j · Cassandra · Elasticsearch · K8s |
 | [**Hotel Analytics & Graph-RAG**](https://github.com/mohameddwalid/International-Hotel-Booking-Analytics-RAG) | ML on 50K bookings (caught data leakage, SHAP/LIME) plus a travel assistant over a Neo4j knowledge graph and semantic review search | Python · scikit-learn · Neo4j · FAISS · Hugging Face |
 | [**ExploreInEase**](https://github.com/mohameddwalid/ExploreInEase) | MERN travel platform with bookings, Stripe payments, the Amadeus API and six user roles | React · Node.js · Express · MongoDB |
+| [**Charity Donations Website**](https://github.com/mohameddwalid/Charity-Donations-Website) | Front-end for a donations platform: donors browse and filter requests (food, clothes, toys, school supplies, blood, medical), and organizations post and track them | React · Material UI · React Router |
 | [**Tomasulo Simulator**](https://github.com/mohameddwalid/tomasulo-algorithm-with-React.js) | Visual simulator of the Tomasulo out-of-order execution algorithm | React · JavaScript |
 
 ---
